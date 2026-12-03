@@ -91,6 +91,7 @@
 - [The Cartographer's Blind Spot](#the-cartographers-blind-spot)
 - [The Red CI Surprise](#the-red-ci-surprise)
 - [Does the Review Ceiling Hold for AI-Native Code?](#does-the-review-ceiling-hold-for-ai-native-code)
+- [The Long Session](#the-long-session)
 - [The Ephemeral Stage](#the-ephemeral-stage)
 
 ---
@@ -1196,6 +1197,32 @@ is not obviously wrong.
 Parked because it is a discussion rather than a finding, and because the session it came up in was nearly full.
 Recorded because it is the kind of thing that otherwise gets re-derived from scratch, differently, without
 anyone noticing it had been raised before.
+
+---
+
+### The Long Session
+
+*Oct 28 – Dec 3, 2026. Opus 5.5.*
+
+One Claude Code session on Raven ran for 37 days, with work in it on every one of the 27 weekdays in that span. Its
+log grew to 290 MB, and its context, a window of about a million tokens, filled and was compacted thirteen times.
+Most days opened with the same line, some variant of *"let's pick up where we left off"*, and work resumed from
+there, often on one of several threads left open the day before.
+
+> JJ: *It's been very convenient to come back in the morning and start with simply "let's pick up where we left off".*
+
+The maintainer's name for what the session had become: an intelligent external memory. It held the open threads,
+about ten at a time by the end, and handed them back on request, in an order, with what each was waiting on.
+
+The memory was not the context, though, or not mostly. A compaction keeps a summary and the last turn, and
+everything else is gone; what carried thirteen of them was what had been written down before each one. A brief
+listing what was done and what came next, updated at each seam; a short memory note pointing at it; and the
+habit, written into the project's instructions, of asking at every seam what had been settled that left no
+diff, and putting that in a file. The session was continuous because its records were, and the conversation was
+the place the records got read back from.
+
+Which turns *[The Ephemeral Stage](#the-ephemeral-stage)* half around. The context is still ephemeral. The work,
+kept in files, need not be, and the session is where it gets picked up again each morning.
 
 ---
 
