@@ -74,6 +74,7 @@
 - [The Asymmetric Sweep](#the-asymmetric-sweep)
 - [The Cross-Repo Helper Generalization](#the-cross-repo-helper-generalization)
 - [The Dissolving Vendor Boundary](#the-dissolving-vendor-boundary)
+- [The Detective's Sofa](#the-detectives-sofa)
 
 *[Conversation as Discovery](#conversation-as-discovery)*
 
@@ -89,6 +90,7 @@
 - [The Style Convergence](#the-style-convergence)
 - [The Cartographer's Blind Spot](#the-cartographers-blind-spot)
 - [The Red CI Surprise](#the-red-ci-surprise)
+- [Does the Review Ceiling Hold for AI-Native Code?](#does-the-review-ceiling-hold-for-ai-native-code)
 - [The Ephemeral Stage](#the-ephemeral-stage)
 
 ---
@@ -1005,6 +1007,20 @@ The methodological observation: this is another instance of the same underlying 
 
 ---
 
+### The Detective's Sofa
+
+*Nov 12, 2026. Opus 5.5.*
+
+A personal Linux machine had accumulated years of installs, and somewhere along the way its package state had wedged: installing `wine32` would remove half of the operating system, whichever package source was used. The maintainer had filed it as too hard to trace, and possibly too complicated to fix, and planned around it. At the next distribution upgrade the machine would be wiped and reinstalled rather than upgraded in place, an XL task where the upgrade would have been an M.
+
+It came up in passing, as the reason for that plan. CC asked the package manager rather than reasoning about it: four read-only probes over SSH, the second of them a simulated install with apt's resolver set to print what it tried (`-o Debug::pkgProblemResolver=yes`). The resolver named the problem at once. Dozens of installed packages depended on `libjpeg8`, which was not installed, because the library providing it, `libjpeg-turbo8`, sat at a version carrying an epoch — `1:2.1.5-…`, from a source no longer configured. An epoch sorts above any version without one, so nothing in the repositories could ever count as an upgrade. A simulated downgrade to the distribution's own build removed nothing. About a minute passed from the question to the proposed fix. The maintainer ran it, and five minutes after the question, a simulated `wine32` install wanted to remove one package instead of half the system.
+
+The activation cost here was the trace, not the fix. The resolver's debug output had always said what was wrong; reading it — a page of `Investigating` and `Broken` lines across dozens of packages, then the status of every JPEG provider — is the tedious part, and the part that costs an agent nothing. Every probe was a simulation, too, so the exploration carried no risk, which is what made it reasonable to start at all on a machine nobody wanted to break further. The estimate that had stood for years was for the diagnosis. Once the diagnosis was cheap, the reinstall went away with it.
+
+The same mechanism as *[The Activation-Cost Collapse](#the-activation-cost-collapse)*, in system administration instead of architecture. The glossary names the shape: a *[detective's sofa](glossary.md#detectives-sofa)*.
+
+---
+
 ## Conversation as Discovery
 
 ### The Pedagogical Ladder
@@ -1159,16 +1175,6 @@ The pairing with *[The Closing Bell](#the-closing-bell)* and *[The Phantom Green
 
 ---
 
-### The Ephemeral Stage
-
-*Feb 2026. Opus 4.6.*
-
-> *Regrettably, less chance for comedy theater in ephemeral CC sessions.*
-
-Improvisational comedy works in claude.ai — the history accumulates into memory, callbacks land, running gags build momentum. In CC, the session is ephemeral. The context gets zapped, and the joke goes with it.
-
----
-
 ### Does the Review Ceiling Hold for AI-Native Code?
 
 *Aug 2026. Opus 5. Open question, parked rather than answered.*
@@ -1193,6 +1199,16 @@ anyone noticing it had been raised before.
 
 ---
 
-*Started: 2026-02-05. Last updated: 2026-11-26.*
+### The Ephemeral Stage
+
+*Feb 2026. Opus 4.6.*
+
+> *Regrettably, less chance for comedy theater in ephemeral CC sessions.*
+
+Improvisational comedy works in claude.ai — the history accumulates into memory, callbacks land, running gags build momentum. In CC, the session is ephemeral. The context gets zapped, and the joke goes with it.
+
+---
+
+*Started: 2026-02-05. Last updated: 2026-12-03.*
 
 *This document is part of the [substrate-independent](https://github.com/Technologicat/substrate-independent) collection.*

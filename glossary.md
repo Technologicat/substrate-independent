@@ -193,6 +193,13 @@ Z
 **Connections:** Cousin to 🌐[security theater](https://en.wikipedia.org/wiki/Security_theater) (Schneier) — both perform a posture in place of work, but security theater defends against a real-but-mishandled threat, whereas a depleted uranium disclaimer performs diligence against a threat that was never live.  
 **Context:** Corporate design docs (the Non-goals section, where the form is native); spec-writing for AI coding agents; any defensive caveat whose function is signalling rather than steering.
 
+## Detective's sofa
+**Meaning:** A system stuck in a state which, by the system's own rules, could not have been reached: no sequence of its moves leads there, and no ordinary one leads out. Yet there it is. The environment changed in a way the analysis does not model, opening a way in that has since closed, so however hard one looks at the system itself, the logical conclusion stays that this cannot have happened.  
+**Example:** A package manager offering to remove half of the operating system to install one package. An installed library sits at a version with no available upgrade path, as the repository it came from no longer offers it, and the package asked for needs a version compatible with the rest. The fix is a manual downgrade, to the version the distribution itself offers, which the package manager neither makes nor suggests.  
+**Etymology:** From Douglas Adams' 🌐[*Dirk Gently's Holistic Detective Agency*](https://en.wikipedia.org/wiki/Dirk_Gently%27s_Holistic_Detective_Agency) (1987), in which a sofa is irreversibly stuck on the staircase to Richard MacDuff's flat, and his simulations show both that it cannot be removed and that it could never have got there in the first place. It came in through a door that existed only at that moment: Reg's flat, which is a time machine, materialised its door halfway up the staircase just as the sofa was being delivered, and the movers turned it using the extra room. When the door dematerialised, the way out went with it (🌐[Dirk Gently Wiki](https://dirkgently.fandom.com/wiki/Sofa_on_the_staircase)). The detective is the book's; the sofa is Richard's.  
+**Connections:** Unlike *[Pharaoh's curse](#pharaohs-curse)*, which is also something wedged but reached by a reasonable sequence of moves, a detective's sofa could not have been reached at all.  
+**Context:** System administration and package management; long-lived installations; any stateful system whose history includes a path that has since closed. A case report: [The Detective's Sofa](field-observations.md#the-detectives-sofa).
+
 ## Digital nature reserve (for prose basilisks)
 **Meaning:** A text (typically a press release or tech article) so dense with self-propagating LLM-ese phrases that it functions as a protected habitat for the species. *"Should put up a warning sign for venomous animals."*  
 **Context:** AI tech journalism.
@@ -526,6 +533,13 @@ Z
 **Etymology:** 🌐[Spork](https://en.wikipedia.org/wiki/Spork), the utensil, whose entire identity is failing a binary; the name works by literal denotation rather than by analogy. The sorting sense arrives via 🌐[WALL-E](https://en.wikipedia.org/wiki/WALL-E) (2008), in which the robot, curating salvage into a cup of spoons and a cup of forks, comes upon one and pauses.  
 **Context:** Taxonomy design; file-format handling; API and schema boundaries. Formally (1/√2)|fork⟩ + (1/√2)|spoon⟩ — see *[superposition state pattern](#superposition-state-pattern)*; the re-cut that resolves a spork is often a *[superposition collapse event](#superposition-collapse-event)*.
 
+## Star Wars blaster flash
+**Meaning:** A rendering artifact: a surface shown for a frame or so in its blank default state before its content arrives. Defaults tend to be white, so on a dark interface it lands as a brief flash of the whole surface. Typically the surface is created first and filled afterwards, and the moment in between gets drawn. The remedy is never to show a surface before it holds something: create it from its content, or fill it with the background it will sit on before anyone can see it.  
+**Etymology:** From the original *Star Wars* (1977), where a blaster hit could flash the whole screen white: a transition that papered over what the special effects of the day could not join seamlessly, the white then fading into the next shot.  
+**Examples:** A GUI that replaces an image texture when its window is resized, creating the new texture blank and filling it a frame later. A web browser in dark mode loading a page: the window shows white before the page arrives, even under a dark-mode extension, plausibly because the extension has nothing to restyle until there is content. Inconvenient at night.  
+**Connections:** The night-time cousin of the web's 🌐[flash of unstyled content](https://en.wikipedia.org/wiki/Flash_of_unstyled_content) (FOUC), where a page appears before its styles. There the content shows undressed; here no content shows at all, only the default behind it.  
+**Context:** GUI programming, texture and canvas updates; dark themes; screens read at night.
+
 ## Substrate-independent
 **Meaning:** From philosophy of mind: the functionalist position that mental states are defined by what they do, not what they're made of. Applied to collaborative work: contributions are evaluated on their own merits, not by the substrate of the contributor. Also a very dry pun on "platform-independent," depending on how you read it.  
 **Context:** AI collaboration policy; functionalism; this repository.
@@ -605,6 +619,6 @@ evocative half transmits, the precise half still needs the definition.
 
 ---
 
-*Started: 2026-02-05. Last updated: 2026-11-09.*
+*Started: 2026-02-05. Last updated: 2026-12-03.*
 
 *This document is part of the [substrate-independent](https://github.com/Technologicat/substrate-independent) collection.*
