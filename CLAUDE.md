@@ -18,6 +18,8 @@ Plus housekeeping: `README.md`, `LICENSE.md`, `AUTHORS.md`, and the `scripts/` f
 
 Entries are alphabetical. Within a letter section, sort by case-insensitive plain-string ordering of the entry title with non-alphanumerics stripped (so `co-` and `cognize` both sort under `co`, with `co-` first by length). Letter sections are bracketed by a top-level `# A`, `# B`, etc., heading; entry titles use `## Title`.
 
+Abbreviations and alternate spellings go in the heading, in trailing parentheses, comma-separated: `## Je ne sais quoi (jnsq)`. That is the format `grimoire` — the lorebook tool that serves these entries to LLM frontends — reads as aliases, so each one triggers the entry as the title does; in an **Abbreviation:** field it would not. Two side effects: GitHub's anchor includes the parenthetical (`#je-ne-sais-quoi-jnsq`), so links to the entry must use it; and `grimoire` reads *any* trailing parenthetical as aliases, whether or not it was meant as one.
+
 Standard entry format:
 
 ```
