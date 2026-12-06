@@ -200,7 +200,7 @@ Z
 **Connections:** Unlike *[Pharaoh's curse](#pharaohs-curse)*, which is also something wedged but reached by a reasonable sequence of moves, a detective's sofa could not have been reached at all.  
 **Context:** System administration and package management; long-lived installations; any stateful system whose history includes a path that has since closed. A case report: [The Detective's Sofa](field-observations.md#the-detectives-sofa).
 
-## Digital nature reserve (for prose basilisks)
+## Digital nature reserve (prose basilisks)
 **Meaning:** A text (typically a press release or tech article) so dense with self-propagating LLM-ese phrases that it functions as a protected habitat for the species. *"Should put up a warning sign for venomous animals."*  
 **Context:** AI tech journalism.
 
