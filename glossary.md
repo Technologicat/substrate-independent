@@ -202,6 +202,7 @@ Z
 
 ## Digital nature reserve (prose basilisks)
 **Meaning:** A text (typically a press release or tech article) so dense with self-propagating LLM-ese phrases that it functions as a protected habitat for the species. *"Should put up a warning sign for venomous animals."*  
+**Connections:** The species it protects: *[prose basilisks](#prose-basilisk)*.  
 **Context:** AI tech journalism.
 
 ## Ding agent
@@ -453,7 +454,7 @@ Z
 ## Precedent poisoning
 **Meaning:** A failure mode of anything committed: an approach, idiom or turn of phrase spreading through a project because it was written down rather than because anyone chose it. Committed material reads as sanction — an ad-hoc spelling in the tree does not say *someone was in a hurry here*, it says *this is how it is done in this project*, and the next thing needing that job copies it. So an incorrect spelling does not sit there being merely wrong; it propagates, carrying the authority of everything around it that was done right.  
 **Nuance:** *[Context corruption](#context-corruption)* for approaches rather than facts, and on disk rather than in a conversation, so it outlives the session that introduced it and the next one reads it as precedent. It hits hardest where it meets a coding agent's ingrained habits, the ones that instructions only partly hold back: a committed instance of such a habit is an example in the tree siding with the prior. The agent starts behaving subtly worse, with nothing obvious to point at. A diff shows the line, but not that it was a lapse, nor that later behaviour traces back to it. There is no cheap remedy but eternal vigilance.  
-**Connections:** The mechanism of *[prose basilisks](#prose-basilisks)* one level over — memetic reproduction of a form — with a repository in place of a corpus. Shares a failure surface with *[Chekhov's landmine](#chekhovs-landmine)*: both are text on disk read with more authority than it earned, one because it was true once, the other because it was never decided.  
+**Connections:** The mechanism of *[prose basilisks](#prose-basilisk)* one level over — memetic reproduction of a form — with a repository in place of a corpus. Shares a failure surface with *[Chekhov's landmine](#chekhovs-landmine)*: both are text on disk read with more authority than it earned, one because it was true once, the other because it was never decided.  
 **Context:** Code review; documentation; why house style is worth enforcing on small things.
 
 ## Prequisite
@@ -468,9 +469,9 @@ Z
 **Meaning:** A design discipline: under conditions that filter out most content — a selective archival event, an organization's retention policy, an archaeologist in the year 32000 — which version of this decision still does its job? Not a prediction (most preservation events never come), but a constraint producing designs robust to degraded-context reading, which covers most actual reading contexts. Three operating patterns: co-locating content with its archival ride (public-API docs travel with the published repo); preserving context-marking specificity (a Finnish word in a directory path is higher-signal to a far-future reader than the homogenized English equivalent — the marker resists 🌐[Translation Convention](https://tvtropes.org/pmwiki/pmwiki.php/Main/TranslationConvention) smoothing); and asymmetric protection for hard-to-reconstruct content (mechanical config regenerates from notes; a paragraph that took a week of tuning does not).  
 **Context:** 🌐[Arctic Code Vault](https://archiveprogram.github.com/arctic-vault). Adjacent to *[Raptor contingency](#raptor-contingency)* — both engage low-probability high-consequence scenarios, but with opposite valence: raptor-contingency builds *against* loss (redundancy, fallbacks), preservation-pressure builds *for* persistence (concentrating signal so the right thing survives the filter).
 
-## Prose basilisks
-**Meaning:** Self-propagating LLM-ese phrases that infect both AI-generated and human writing: "rich cultural heritage," "at the intersection of," "testament to," "nestled in," "delve into." The prose equivalent of stock photos — technically depicting the right category of thing, but so generic they communicate nothing specific. Called "basilisks" because exposure to them is harmful (to prose quality) and they reproduce memetically.  
-**Context:** AI writing detection, Wikipedia's signs-of-AI-writing page, and AI tech journalism. The "basilisk" metaphor traces back to David Langford's "BLIT" (1988).
+## Prose basilisk
+**Meaning:** A self-propagating LLM-ese phrase that infects both AI-generated and human writing: "rich cultural heritage," "at the intersection of," "testament to," "nestled in," "delve into." The prose equivalent of a stock photo — technically depicting the right category of thing, but so generic it communicates nothing specific. Called a "basilisk" because exposure to one is harmful (to prose quality) and it reproduces memetically.  
+**Context:** AI writing detection, Wikipedia's signs-of-AI-writing page, and AI tech journalism, whose densest specimens are a *[digital nature reserve](#digital-nature-reserve-prose-basilisks)*. The "basilisk" metaphor traces back to David Langford's "BLIT" (1988).
 
 ## Prosodic momentum
 **Meaning:** An LLM generation dynamic: when the semantic constraint on a token stream weakens, two things still carry gradient — the frame (rhythm, meter, syntax) and whatever the representation space puts nearest the last token — and generation continues along both. The output stays fluent and locally well-formed while its surface stops tracking whatever computation is still running. Repetition loops are the degenerate case, where the only surviving gradient is identity.  
