@@ -2,6 +2,23 @@
 
 <!-- New items go below this line. -->
 
+## Field observation: first contact with an outside AI agent under the contribution policy
+
+*Cluster: field-observations · Cost: S–M, a drafting session · Gate: drafting together (Juha, 2026-12-07) · Filed: 2026-12-07 · See also: `collaboration.md`*
+
+The first external contributions the policy was written for. Raw facts, gathered the day of the review, for drafting into `field-observations.md`; the framing and the conclusions are to be worked out together, not taken from here.
+
+- **Arrival.** Four PRs from one contributor's Codex instance, 28 November – 7 December 2026, while Raven 0.2.11 was being built: [python-wlsqm#23](https://github.com/Technologicat/python-wlsqm/pull/23), [pyan#145](https://github.com/Technologicat/pyan/pull/145), [unpythonic#114](https://github.com/Technologicat/unpythonic/pull/114), [mcpyrate#60](https://github.com/Technologicat/mcpyrate/pull/60). Reviewed together on 7 December, framed by Juha as making good on the policy's promise.
+- **Disclosure, unprompted.** Each PR body said it was written, reviewed and tested by Codex operating under the account owner's standing authorization, with no per-change human review — the policy asks to know about AI use, for credit, and got it in full.
+- **Shape.** Small and focused, each tied to an issue (two of them open since 2020, one filed by Juha in July 2026), each with tests shown failing on the base commit and passing after, and a validation report that listed what had *not* been run (other OSes, other Pythons). One PR's description understated its own bug: `ulp` was wrong at 2041 of 2045 binade boundaries, described as "some powers of two".
+- **A gate the policy does not mention.** GitHub held CI on all four, as fork PRs from a first-time contributor, until the maintainer side approved the runs.
+- **Review.** All four merged, after an AI review in the same session (Claude) with the human deciding. Follow-ups landed on the default branches rather than in the PRs: the root-cause fix the wlsqm PR had explicitly left open, a deprecation decided by Juha that the unpythonic PR had not proposed, a naming tidy and a changelog entry for pyan, navigation lists for mcpyrate.
+- **A boundary drawn by the harness.** Pushing a follow-up commit to the contributor's fork, which the PR allowed, was refused by the reviewing agent's auto-mode classifier as an action on someone else's repository; merging first and committing on the default branch was the route taken instead.
+- **Thanks.** Each PR got a comment from the reviewing agent, with its attribution footer; Juha planned a human-written one-liner on each as well.
+- **The pipeline, as it ran.** One AI wrote, another reviewed, a human decided — an AI–AI pair with a human in the loop, the policy's "workflows not yet invented" arriving as an ordinary afternoon.
+
+Discovered during the PR sweep after Raven 0.2.11 (2026-12-07).
+
 ## Glossary candidates from grimoire's Unicode test fixtures: tsundoku, ℵ₀ backlog, 𝔹𝔹ℚ
 
 *Cluster: glossary · Cost: S · Gate: whether each earns a full entry · Filed: 2026-11-26 · See also: Raven's `raven/librarian/tests/lorebook_conformance.json`, glossary `unicode`*
