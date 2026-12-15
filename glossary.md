@@ -110,6 +110,13 @@ Z
 **Connections:** The shared foil for two entries on the surface-versus-backing axis: *[prosodic momentum](#prosodic-momentum)* arrives at the same surface-without-substance by a different route (a constraint dropping out rather than tokenization), and *[jazz](#jazz)* is its inverse — a surface that looks wrong with the competence fully present.  
 **Context:** LLM humor generation.
 
+## Cat gift
+**Meaning:** A piece of work given unrequested to people who did not know they needed it, built to a standard nobody asked for, and handed over with the expectation of gratitude. The canonical form is open-source software: a library or tool released because its author found the gap, arriving with tests, documentation and a changelog on first contact. The gift is a bet on a latent need, so the recipient learns of the need and its answer at the same moment; some recipients never wanted the mouse, and some turn out to have needed it badly. What separates a cat gift from ordinary unsolicited output is that it is finished, and the giver does not ask whether it is wanted.  
+**Usage:** *"Here's a piece of software that you didn't realize you needed. It's thoroughly built and tested. Coverage is at 85%. You're welcome. Baka."*  
+**Etymology:** The domestic cat's habit of leaving a mouse on the doorstep: unannounced, carefully chosen, and presented as if the household had been waiting for it. *Baka* (Japanese, "idiot") is the tsundere sign-off, generosity delivered in the register of disdain.  
+**Connections:** *[Cyberpunk engineering](#cyberpunk-engineering)* is what makes the thoroughness affordable; an *[upstream lift](#upstream-lift)* is one way a component built for home use ends up on the doorstep. The standard it is built to is *[aria-worthy](#aria-worthy-design)*, set by the giver's own body of work.  
+**Context:** Open-source development by individuals and very small teams; AI-assisted development, where building the thing properly has become cheaper than finding out whether anyone wants it.
+
 ## Chekhov's landmine
 **Meaning:** An incidental specific — a count, a version, a model name, a "there is no way to…" — that is true when written and decays silently, detonating later under a reader who has no reason to doubt it. Chekhov's gun is planted deliberately and must go off; this one is planted absent-mindedly, goes off anyway, and points the wrong way.  
 **Nuance:** A *dated record* is not one. A measurement in an investigation, a testing history, a stored sample naming what produced it — those are pinned to their moment on purpose, and the pinning is what makes them true. The landmine is a decaying claim wearing the clothes of a current one; the tell is a specific that nothing will ever recheck.  
@@ -631,6 +638,6 @@ evocative half transmits, the precise half still needs the definition.
 
 ---
 
-*Started: 2026-02-05. Last updated: 2026-12-06.*
+*Started: 2026-02-05. Last updated: 2026-12-15.*
 
 *This document is part of the [substrate-independent](https://github.com/Technologicat/substrate-independent) collection.*
