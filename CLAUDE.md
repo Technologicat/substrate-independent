@@ -97,6 +97,8 @@ After adding entries, run `python3 scripts/check-glossary.py`. It checks section
 
 **Running it is how a session that does not have this file loaded still gets these right.** A glossary entry arrives while working on something else, so the context that produced it and the context that knows these conventions are rarely loaded together — which is an argument for reaching for the checker rather than for this document. It catches everything here that can be caught mechanically.
 
+**CI runs the glossary checker on every push**, with `spiritlevel links` (every document's links and tables of contents resolve) and the scripts' tests (`.github/workflows/ci.yml`). So a push touching only Markdown can fail CI here, and is worth watching.
+
 ## On register
 
 Read several existing entries in the relevant file before drafting a new one. Match the register of what's there rather than introducing a new voice. When in doubt whether a draft fits, ask the human collaborator before committing.
