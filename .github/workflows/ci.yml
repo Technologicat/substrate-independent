@@ -25,7 +25,7 @@ jobs:
     - name: Install the checkers
       run: |
         python -m pip install --upgrade pip
-        pip install spiritlevel pytest
+        pip install "spiritlevel>=0.2.0" pytest
     - name: Check that the documents' links resolve
       run: spiritlevel links
     - name: Check the glossary's conventions
