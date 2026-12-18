@@ -351,6 +351,13 @@ Z
 
 # K
 
+## Kitchensink surprise
+**Meaning:** A packaging failure: installing one package puts importable names into the environment that nobody asked for and nothing declares, so the user meets them later — in a namespace listing, a traceback, an autocomplete — with no way to tell from the name where they came from. The names are usually a package's internal parts, vendored dependencies or a helper library, shipped at the top level because that was the path of least resistance. The test is whether a user could have guessed the name from what they installed. A fork that provides the original's import names passes (`pip install pillow` gives `import PIL`), as does a package standing in for a well-known one; a part that no user of the package has heard of does not.  
+**Usage:** *"Where did `kitchensink` come from? I'm sure I didn't pip-install that, and it's not in my deps either."*  
+**Etymology:** *Everything but the kitchen sink*, with the sink included after all, unannounced.  
+**Connections:** *[Spooky action at a distance](#spooky-action-at-a-distance)* with the environment as the text: the name is right there, and its cause is an install made for something else.  
+**Context:** Python packaging, where one distribution may install any number of top-level packages under a name that matches none of them; vendored stacks and monorepos.
+
 ## Kolmogorov taming
 **Meaning:** The way nontrivial UX and GUI work actually proceeds: one small detail at a time, with no pass that gets them all at once. Such code carries many details, none derivable from the others, so there is nothing to compress and no abstraction that retires a class of them. Some interfere with each other — fixing one exposes or masks another — and have to be considered together; the rest are independent, each observed and fixed on its own. Progress is therefore counted in details rather than in features, and the count is not knowable in advance. Hence the schedule: a week or two for anything nontrivial, reserved with a load-bearing sigh, by anyone who has done it before.  
 **Etymology:** From 🌐[Kolmogorov complexity](https://en.wikipedia.org/wiki/Kolmogorov_complexity), the length of the shortest program that produces a given object.  
@@ -638,6 +645,6 @@ evocative half transmits, the precise half still needs the definition.
 
 ---
 
-*Started: 2026-02-05. Last updated: 2026-12-15.*
+*Started: 2026-02-05. Last updated: 2026-12-18.*
 
 *This document is part of the [substrate-independent](https://github.com/Technologicat/substrate-independent) collection.*
